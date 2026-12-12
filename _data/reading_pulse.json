@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T19:43:25.814Z",
+  "generated_at": "2026-12-12T18:24:00.328Z",
   "period": {
-    "start": "2026-11-13",
-    "end": "2026-12-12",
+    "start": "2026-11-14",
+    "end": "2026-12-13",
     "timezone": "Asia/Seoul"
   },
   "site": {
