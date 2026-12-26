@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T10:42:19.546Z",
+  "generated_at": "2026-12-26T10:10:24.899Z",
   "period": {
-    "start": "2026-11-26",
-    "end": "2026-12-25",
+    "start": "2026-11-27",
+    "end": "2026-12-26",
     "timezone": "Asia/Seoul"
   },
   "site": {
-    "total": 467
+    "total": 469
   },
   "posts": [
     {
